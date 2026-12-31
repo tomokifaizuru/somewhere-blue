@@ -2,6 +2,8 @@
 
 A first-person 3D world to wander around in, somewhere between dreamcore and Frutiger Aero. Nothing to win and nowhere to be.
 
+**[Play it in your browser](https://tomokifaizuru.github.io/somewhere-blue/)**
+
 ![The Meadow](screenshot.jpg)
 
 ## Places
